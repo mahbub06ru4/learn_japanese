@@ -1,0 +1,18 @@
+{
+  "id": "jlpt-n4",
+  "name": "JLPT N4",
+  "version": "as given in the master prompt",
+  "effectiveDate": null,
+  "lastVerified": "2026-12-08",
+  "verified": false,
+  "sourceUrls": ["https://www.jlpt.jp/e/guideline/testsections.html"],
+  "totalQuestions": null,
+  "totalMinutes": 115,
+  "sections": [
+    { "id": "vocabulary", "name": "Language Knowledge (Vocabulary)", "questions": null, "minutes": 25, "questionTypes": [] },
+    { "id": "grammar-reading", "name": "Language Knowledge (Grammar) and Reading", "questions": null, "minutes": 55, "questionTypes": [] },
+    { "id": "listening", "name": "Listening", "questions": null, "minutes": 35, "questionTypes": [] }
+  ],
+  "navigation": { "perSectionTimeLimit": true, "reviewWithinSection": true, "returnToPreviousSection": false, "listeningReview": false, "listeningPlays": 1 },
+  "notes": ["Not verified: the official JLPT site was under maintenance on 2026-12-08. Times are from the master prompt and must be rechecked.", "Question counts and pass marks are not recorded until verified."]
+}

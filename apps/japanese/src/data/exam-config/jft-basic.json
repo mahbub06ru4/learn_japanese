@@ -1,0 +1,24 @@
+{
+  "id": "jft-basic",
+  "name": "JFT-Basic (Japan Foundation Test for Basic Japanese)",
+  "version": "A1 / A2.1 / A2.2 framework",
+  "effectiveDate": "2026-08",
+  "lastVerified": "2026-12-08",
+  "verified": true,
+  "sourceUrls": ["https://www.jpf.go.jp/jft-basic/e/about/", "https://www.jpf.go.jp/jft-basic/e/faq/"],
+  "totalQuestions": 50,
+  "totalMinutes": 60,
+  "sections": [
+    { "id": "script-vocabulary", "name": "Script and Vocabulary", "questions": 12, "minutes": null, "questionTypes": ["Word meaning", "Word usage", "Kanji reading", "Kanji meaning and usage"] },
+    { "id": "conversation-expression", "name": "Conversation and Expression", "questions": 12, "minutes": null, "questionTypes": ["Grammar", "Expression"] },
+    { "id": "listening", "name": "Listening Comprehension", "questions": 12, "minutes": null, "questionTypes": ["Conversations", "At shops and public places", "Announcements and instructions"] },
+    { "id": "reading", "name": "Reading Comprehension", "questions": 12, "minutes": null, "questionTypes": ["Short letters and messages", "Information search on notices and signs"] }
+  ],
+  "navigation": { "perSectionTimeLimit": false, "reviewWithinSection": true, "returnToPreviousSection": false, "listeningReview": false, "listeningPlays": 2 },
+  "notes": [
+    "About 50 questions in 60 minutes; the official page says around 12 questions per section.",
+    "Scores 10 to 250: 145-174 A1, 175-199 A2.1, 200-250 A2.2 (A2). A1 and A2.1 are measured from August 2026.",
+    "No speaking or writing questions. No minimum score per section.",
+    "Our practice scores are percentages and are not converted to the official 10-250 scale."
+  ]
+}
